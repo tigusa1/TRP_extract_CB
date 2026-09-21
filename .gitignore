@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Raw source data
+data/*/raw/
+
+# Generated analysis output
+outputs/
+
+# macOS
+.DS_Store
