@@ -1,0 +1,131 @@
+file,report,variable,page,curve,n_forecasts,status,reason
+Inflation-Report-December-2010.pdf,2010Q4,CPI,,,0,skipped,forecast page not found
+Inflation-Report-December-2010.pdf,2010Q4,GDP,,,0,skipped,forecast page not found
+Inflation-Report-December-2011.pdf,2011Q4,CPI,9.0,53.0,1,ok,
+Inflation-Report-December-2011.pdf,2011Q4,GDP,51.0,53.0,1,ok,
+Inflation-Report-June-2002.pdf,2002Q2,CPI,10.0,,0,skipped,No plausible central curves
+Inflation-Report-June-2002.pdf,2002Q2,GDP,,,0,skipped,forecast page not found
+Inflation-Report-June-2010.pdf,2010Q2,CPI,,,0,skipped,forecast page not found
+Inflation-Report-June-2010.pdf,2010Q2,GDP,99.0,108.0,13,ok,
+Inflation-Report-June-2011.pdf,2011Q2,CPI,,,0,skipped,forecast page not found
+Inflation-Report-June-2011.pdf,2011Q2,GDP,,,0,skipped,forecast page not found
+Inflation-Report-March-2010.pdf,2010Q1,CPI,,,0,skipped,forecast page not found
+Inflation-Report-March-2010.pdf,2010Q1,GDP,97.0,,0,skipped,No plausible central curves
+Inflation-Report-March-2011.pdf,2011Q1,CPI,,,0,skipped,forecast page not found
+Inflation-Report-March-2011.pdf,2011Q1,GDP,,,0,skipped,forecast page not found
+Inflation-Report-September-2010.pdf,2010Q3,CPI,,,0,skipped,forecast page not found
+Inflation-Report-September-2010.pdf,2010Q3,GDP,,,0,skipped,forecast page not found
+Inflation-Report-September-2011.pdf,2011Q3,CPI,104.0,,0,skipped,"Candidate curves found, but none had usable axes"
+Inflation-Report-September-2011.pdf,2011Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-april-2014.pdf,2014Q2,CPI,118.0,,0,skipped,No plausible central curves
+inflation-report-april-2014.pdf,2014Q2,GDP,117.0,,0,skipped,No plausible central curves
+inflation-report-december-2012.pdf,2012Q4,CPI,116.0,53.0,8,ok,
+inflation-report-december-2012.pdf,2012Q4,GDP,47.0,,0,skipped,No quarterly forecasts extracted
+inflation-report-december-2013.pdf,2013Q4,CPI,116.0,53.0,3,ok,
+inflation-report-december-2013.pdf,2013Q4,GDP,115.0,53.0,3,ok,
+inflation-report-december-2015.pdf,2015Q4,CPI,,,0,skipped,forecast page not found
+inflation-report-december-2015.pdf,2015Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2016.pdf,2016Q4,CPI,,,0,skipped,forecast page not found
+inflation-report-december-2016.pdf,2016Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2017.pdf,2017Q4,CPI,,,0,skipped,forecast page not found
+inflation-report-december-2017.pdf,2017Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2018.pdf,2018Q4,CPI,117.0,53.0,8,ok,
+inflation-report-december-2018.pdf,2018Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2019.pdf,2019Q4,CPI,101.0,56.0,8,ok,
+inflation-report-december-2019.pdf,2019Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2020.pdf,2020Q4,CPI,157.0,53.0,8,ok,
+inflation-report-december-2020.pdf,2020Q4,GDP,158.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-december-2021.pdf,2021Q4,CPI,160.0,71.0,8,ok,
+inflation-report-december-2021.pdf,2021Q4,GDP,161.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-december-2022.pdf,2022Q4,CPI,109.0,54.0,8,ok,
+inflation-report-december-2022.pdf,2022Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2023.pdf,2023Q4,CPI,125.0,,0,skipped,Ambiguous central curve: 2 usable candidates
+inflation-report-december-2023.pdf,2023Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2024.pdf,2024Q4,CPI,139.0,,0,skipped,Ambiguous central curve: 36 usable candidates
+inflation-report-december-2024.pdf,2024Q4,GDP,,,0,skipped,forecast page not found
+inflation-report-december-2025.pdf,2025Q4,CPI,147.0,69.0,8,ok,
+inflation-report-december-2025.pdf,2025Q4,GDP,149.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-january-2015.pdf,2015Q1,CPI,134.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-january-2015.pdf,2015Q1,GDP,133.0,53.0,6,ok,
+inflation-report-july-2014.pdf,2014Q3,CPI,122.0,,0,skipped,No plausible central curves
+inflation-report-july-2014.pdf,2014Q3,GDP,119.0,54.0,9,ok,
+inflation-report-june-2012.pdf,2012Q2,CPI,108.0,,0,skipped,No plausible central curves
+inflation-report-june-2012.pdf,2012Q2,GDP,52.0,,0,skipped,No quarterly forecasts extracted
+inflation-report-june-2013.pdf,2013Q2,CPI,121.0,,0,skipped,No plausible central curves
+inflation-report-june-2013.pdf,2013Q2,GDP,114.0,,0,skipped,No plausible central curves
+inflation-report-june-2016.pdf,2016Q2,CPI,113.0,73.0,10,ok,
+inflation-report-june-2016.pdf,2016Q2,GDP,114.0,71.0,9,ok,
+inflation-report-june-2017.pdf,2017Q2,CPI,,,0,skipped,forecast page not found
+inflation-report-june-2017.pdf,2017Q2,GDP,104.0,82.0,5,ok,
+inflation-report-june-2018.pdf,2018Q2,CPI,,,0,skipped,forecast page not found
+inflation-report-june-2018.pdf,2018Q2,GDP,,,0,skipped,forecast page not found
+inflation-report-june-2019.pdf,2019Q2,CPI,107.0,58.0,6,ok,
+inflation-report-june-2019.pdf,2019Q2,GDP,,,0,skipped,forecast page not found
+inflation-report-june-2020.pdf,2020Q2,CPI,144.0,71.0,6,ok,
+inflation-report-june-2020.pdf,2020Q2,GDP,145.0,,0,skipped,No plausible central curves
+inflation-report-june-2021.pdf,2021Q2,CPI,129.0,,0,skipped,No plausible central curves
+inflation-report-june-2021.pdf,2021Q2,GDP,130.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-june-2022.pdf,2022Q2,CPI,129.0,53.0,6,ok,
+inflation-report-june-2022.pdf,2022Q2,GDP,130.0,,0,skipped,Ambiguous central curve: 2 usable candidates
+inflation-report-june-2023.pdf,2023Q2,CPI,120.0,,0,skipped,Ambiguous central curve: 2 usable candidates
+inflation-report-june-2023.pdf,2023Q2,GDP,,,0,skipped,forecast page not found
+inflation-report-june-2024.pdf,2024Q2,CPI,127.0,54.0,6,ok,
+inflation-report-june-2024.pdf,2024Q2,GDP,,,0,skipped,forecast page not found
+inflation-report-june-2025.pdf,2025Q2,CPI,144.0,54.0,6,ok,
+inflation-report-june-2025.pdf,2025Q2,GDP,,,0,skipped,forecast page not found
+inflation-report-june-2026.pdf,2026Q2,CPI,142.0,54.0,6,ok,
+inflation-report-june-2026.pdf,2026Q2,GDP,144.0,55.0,6,ok,
+inflation-report-march-2012.pdf,2012Q1,CPI,114.0,,0,skipped,No quarterly forecasts extracted
+inflation-report-march-2012.pdf,2012Q1,GDP,54.0,,0,skipped,No quarterly forecasts extracted
+inflation-report-march-2013.pdf,2013Q1,CPI,114.0,53.0,7,ok,
+inflation-report-march-2013.pdf,2013Q1,GDP,106.0,53.0,6,ok,
+inflation-report-march-2016.pdf,2016Q1,CPI,,,0,skipped,forecast page not found
+inflation-report-march-2016.pdf,2016Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2017.pdf,2017Q1,CPI,,,0,skipped,forecast page not found
+inflation-report-march-2017.pdf,2017Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2018.pdf,2018Q1,CPI,,,0,skipped,forecast page not found
+inflation-report-march-2018.pdf,2018Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2019.pdf,2019Q1,CPI,97.0,70.0,7,ok,
+inflation-report-march-2019.pdf,2019Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2021.pdf,2021Q1,CPI,153.0,54.0,7,ok,
+inflation-report-march-2021.pdf,2021Q1,GDP,154.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-march-2022.pdf,2022Q1,CPI,146.0,,0,skipped,Ambiguous central curve: 2 usable candidates
+inflation-report-march-2022.pdf,2022Q1,GDP,147.0,53.0,13,ok,
+inflation-report-march-2023.pdf,2023Q1,CPI,111.0,54.0,7,ok,
+inflation-report-march-2023.pdf,2023Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2024.pdf,2024Q1,CPI,133.0,54.0,7,ok,
+inflation-report-march-2024.pdf,2024Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2025.pdf,2025Q1,CPI,139.0,,0,skipped,Ambiguous central curve: 2 usable candidates
+inflation-report-march-2025.pdf,2025Q1,GDP,,,0,skipped,forecast page not found
+inflation-report-march-2026.pdf,2026Q1,CPI,147.0,69.0,7,ok,
+inflation-report-march-2026.pdf,2026Q1,GDP,149.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-may-2015.pdf,2015Q2,CPI,,,0,skipped,forecast page not found
+inflation-report-may-2015.pdf,2015Q2,GDP,,,0,skipped,forecast page not found
+inflation-report-october-2014.pdf,2014Q4,CPI,129.0,,0,skipped,No plausible central curves
+inflation-report-october-2014.pdf,2014Q4,GDP,129.0,,0,skipped,No plausible central curves
+inflation-report-september-2012.pdf,2012Q3,CPI,122.0,428.0,9,ok,
+inflation-report-september-2012.pdf,2012Q3,GDP,54.0,53.0,8,ok,
+inflation-report-september-2013.pdf,2013Q3,CPI,119.0,53.0,7,ok,
+inflation-report-september-2013.pdf,2013Q3,GDP,117.0,53.0,4,ok,
+inflation-report-september-2015.pdf,2015Q3,CPI,,,0,skipped,forecast page not found
+inflation-report-september-2015.pdf,2015Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2016.pdf,2016Q3,CPI,,,0,skipped,forecast page not found
+inflation-report-september-2016.pdf,2016Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2017.pdf,2017Q3,CPI,,,0,skipped,forecast page not found
+inflation-report-september-2017.pdf,2017Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2018.pdf,2018Q3,CPI,,,0,skipped,forecast page not found
+inflation-report-september-2018.pdf,2018Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2019.pdf,2019Q3,CPI,105.0,,0,skipped,No plausible central curves
+inflation-report-september-2019.pdf,2019Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2020.pdf,2020Q3,CPI,148.0,56.0,5,ok,
+inflation-report-september-2020.pdf,2020Q3,GDP,148.0,56.0,5,ok,
+inflation-report-september-2021.pdf,2021Q3,CPI,137.0,,0,skipped,No plausible central curves
+inflation-report-september-2021.pdf,2021Q3,GDP,138.0,,0,skipped,"Candidate curves found, but none had usable axes"
+inflation-report-september-2022.pdf,2022Q3,CPI,133.0,54.0,5,ok,
+inflation-report-september-2022.pdf,2022Q3,GDP,134.0,,0,skipped,Ambiguous central curve: 2 usable candidates
+inflation-report-september-2023.pdf,2023Q3,CPI,,,0,skipped,forecast page not found
+inflation-report-september-2023.pdf,2023Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2024.pdf,2024Q3,CPI,149.0,71.0,5,ok,
+inflation-report-september-2024.pdf,2024Q3,GDP,,,0,skipped,forecast page not found
+inflation-report-september-2025.pdf,2025Q3,CPI,130.0,72.0,5,ok,
+inflation-report-september-2025.pdf,2025Q3,GDP,,,0,skipped,forecast page not found
